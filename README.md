@@ -1,6 +1,6 @@
 # Hi, I'm Sonali 👋 Full-Stack AI Engineer in Munich
 
-I build LLM-powered products end to end: prompts, structured outputs, RAG, agents and evals, plus the interface on top. 5+ years shipping web products, including e-commerce platforms serving 5M+ users across 20+ countries.
+I build LLM-powered products end to end: prompts, structured outputs, RAG, agents and evals, plus the interface on top. 6+ years shipping web products, including e-commerce platforms serving 5M+ users across 20+ countries.
 Currently building:
 
 ##  🔨 What I'm building
