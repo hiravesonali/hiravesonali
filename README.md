@@ -11,7 +11,7 @@ Turing College AI Engineering (Oct 2026 – Jan 2027): Python, LLM APIs, RAG, ag
 
 ## 🧰 Stack
 
-AI: OpenAI & Anthropic APIs · OpenRouter · Pydantic · ChromaDB · RAG · Agents · LLM-as-a-Judge · Guardrails
+AI: OpenAI & Anthropic APIs · OpenRouter · Pydantic · ChromaDB · RAG · Agents · Langchain · LLM-as-a-Judge · Guardrails
 Languages: Python · TypeScript · JavaScript · SQL
 Web: React · Next.js · Vue · Nuxt · Node.js · Nitro · FastAPI · Streamlit · Tailwind CSS
 Data & Infra: PostgreSQL · Drizzle ORM · Docker · Cloudflare · Vercel · GitHub Actions
